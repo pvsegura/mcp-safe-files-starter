@@ -1,0 +1,9 @@
+{
+  "name": "mcp-safe-files-starter",
+  "version": "1.0.0",
+  "description": "A minimal MCP server in plain Node.js, with a tested guard against path traversal.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/server.check.mjs" }
+}
